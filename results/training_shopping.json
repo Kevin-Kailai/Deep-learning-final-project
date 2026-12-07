@@ -1,0 +1,94 @@
+{
+  "stage": "shopping",
+  "source": "reranker_afqmc",
+  "checkpoint": "reranker",
+  "train_pairs": 234,
+  "validation_pairs": 135,
+  "seed": 42,
+  "epochs": 6,
+  "best_epoch": 6,
+  "batch_size": 16,
+  "max_length": 64,
+  "learning_rate": 1e-05,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch_version": "2.14.1+cu132",
+  "precision": "bfloat16",
+  "training_seconds": 5.11,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.46547914137188184,
+      "validation": {
+        "loss": 0.3271683302190569,
+        "accuracy": 0.8666666666666667,
+        "precision": 0.6888888888888889,
+        "recall": 0.8857142857142857,
+        "f1": 0.775
+      },
+      "elapsed_seconds": 1.09
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3561604817708333,
+      "validation": {
+        "loss": 0.2761447482086994,
+        "accuracy": 0.8814814814814815,
+        "precision": 0.7714285714285715,
+        "recall": 0.7714285714285715,
+        "f1": 0.7714285714285715
+      },
+      "elapsed_seconds": 1.95
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.23818734963225502,
+      "validation": {
+        "loss": 0.23857331458065245,
+        "accuracy": 0.9111111111111111,
+        "precision": 0.8108108108108109,
+        "recall": 0.8571428571428571,
+        "f1": 0.8333333333333334
+      },
+      "elapsed_seconds": 2.6
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.22135729680203983,
+      "validation": {
+        "loss": 0.21193259926857771,
+        "accuracy": 0.9407407407407408,
+        "precision": 0.8648648648648649,
+        "recall": 0.9142857142857143,
+        "f1": 0.8888888888888888
+      },
+      "elapsed_seconds": 3.45
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.13984380210312003,
+      "validation": {
+        "loss": 0.19793882008503985,
+        "accuracy": 0.9407407407407408,
+        "precision": 0.8857142857142857,
+        "recall": 0.8857142857142857,
+        "f1": 0.8857142857142857
+      },
+      "elapsed_seconds": 4.28
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.1283397188044002,
+      "validation": {
+        "loss": 0.20221082899305556,
+        "accuracy": 0.9481481481481482,
+        "precision": 0.9375,
+        "recall": 0.8571428571428571,
+        "f1": 0.8955223880597015
+      },
+      "elapsed_seconds": 4.91
+    }
+  ],
+  "checkpoint_minutes": 30,
+  "training_state": "checkpoints\\shopping\\latest.pt"
+}

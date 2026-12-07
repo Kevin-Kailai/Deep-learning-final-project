@@ -1,0 +1,46 @@
+{
+  "stage": "afqmc",
+  "source": "macbert",
+  "checkpoint": "reranker_afqmc",
+  "train_pairs": 8000,
+  "validation_pairs": 1000,
+  "seed": 42,
+  "epochs": 2,
+  "best_epoch": 2,
+  "batch_size": 32,
+  "max_length": 64,
+  "learning_rate": 2e-05,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch_version": "2.14.1+cu132",
+  "precision": "bfloat16",
+  "training_seconds": 35.41,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6063858032226562,
+      "validation": {
+        "loss": 0.581232421875,
+        "accuracy": 0.677,
+        "precision": 0.4790996784565916,
+        "recall": 0.4806451612903226,
+        "f1": 0.47987117552334946
+      },
+      "elapsed_seconds": 25.56
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5101272583007812,
+      "validation": {
+        "loss": 0.562716064453125,
+        "accuracy": 0.704,
+        "precision": 0.5230263157894737,
+        "recall": 0.5129032258064516,
+        "f1": 0.5179153094462541
+      },
+      "elapsed_seconds": 35.22
+    }
+  ],
+  "checkpoint_minutes": 30,
+  "training_state": "checkpoints\\afqmc\\latest.pt"
+}

@@ -1,0 +1,123 @@
+{
+  "top_k": 5,
+  "selected_by_validation": "rerank",
+  "device": "cuda",
+  "methods": {
+    "bm25": {
+      "threshold": 12.085603557974633,
+      "validation": {
+        "questions": 50,
+        "in_scope": 35,
+        "out_of_scope": 15,
+        "recall_at_k": 0.8,
+        "top1_accuracy": 0.5714285714285714,
+        "correct_answer_rate": 0.4857142857142857,
+        "out_of_scope_false_answer_rate": 0.06666666666666667,
+        "answer_precision": 0.7083333333333334,
+        "balanced_score": 0.7095238095238096,
+        "median_latency_ms": 0.04754999827127904,
+        "p95_latency_ms": 0.06600000051548705
+      },
+      "test": {
+        "questions": 90,
+        "in_scope": 70,
+        "out_of_scope": 20,
+        "recall_at_k": 0.8714285714285714,
+        "top1_accuracy": 0.5,
+        "correct_answer_rate": 0.37142857142857144,
+        "out_of_scope_false_answer_rate": 0.2,
+        "answer_precision": 0.5098039215686274,
+        "balanced_score": 0.5857142857142857,
+        "median_latency_ms": 0.05060000330558978,
+        "p95_latency_ms": 0.06880000000819564
+      }
+    },
+    "bge": {
+      "threshold": 0.6368131637573242,
+      "validation": {
+        "questions": 50,
+        "in_scope": 35,
+        "out_of_scope": 15,
+        "recall_at_k": 0.9714285714285714,
+        "top1_accuracy": 0.8,
+        "correct_answer_rate": 0.7428571428571429,
+        "out_of_scope_false_answer_rate": 0.06666666666666667,
+        "answer_precision": 0.8666666666666667,
+        "balanced_score": 0.8380952380952381,
+        "median_latency_ms": 2.196800003730459,
+        "p95_latency_ms": 2.5752000001375563
+      },
+      "test": {
+        "questions": 90,
+        "in_scope": 70,
+        "out_of_scope": 20,
+        "recall_at_k": 0.9857142857142858,
+        "top1_accuracy": 0.7857142857142857,
+        "correct_answer_rate": 0.7428571428571429,
+        "out_of_scope_false_answer_rate": 0.2,
+        "answer_precision": 0.7878787878787878,
+        "balanced_score": 0.7714285714285715,
+        "median_latency_ms": 2.254850001918385,
+        "p95_latency_ms": 2.937900004326366
+      }
+    },
+    "rerank_afqmc": {
+      "threshold": 0.25232723355293274,
+      "validation": {
+        "questions": 50,
+        "in_scope": 35,
+        "out_of_scope": 15,
+        "recall_at_k": 0.9714285714285714,
+        "top1_accuracy": 0.8285714285714286,
+        "correct_answer_rate": 0.6857142857142857,
+        "out_of_scope_false_answer_rate": 0.0,
+        "answer_precision": 0.8888888888888888,
+        "balanced_score": 0.8428571428571429,
+        "median_latency_ms": 8.305949999339646,
+        "p95_latency_ms": 9.108499994908925
+      },
+      "test": {
+        "questions": 90,
+        "in_scope": 70,
+        "out_of_scope": 20,
+        "recall_at_k": 0.9857142857142858,
+        "top1_accuracy": 0.7857142857142857,
+        "correct_answer_rate": 0.4857142857142857,
+        "out_of_scope_false_answer_rate": 0.0,
+        "answer_precision": 0.8292682926829268,
+        "balanced_score": 0.7428571428571429,
+        "median_latency_ms": 8.256949997303309,
+        "p95_latency_ms": 8.876399995642714
+      }
+    },
+    "rerank": {
+      "threshold": 0.31529343128204346,
+      "validation": {
+        "questions": 50,
+        "in_scope": 35,
+        "out_of_scope": 15,
+        "recall_at_k": 0.9714285714285714,
+        "top1_accuracy": 0.9428571428571428,
+        "correct_answer_rate": 0.8857142857142857,
+        "out_of_scope_false_answer_rate": 0.0,
+        "answer_precision": 1.0,
+        "balanced_score": 0.9428571428571428,
+        "median_latency_ms": 8.008649998373585,
+        "p95_latency_ms": 8.43650000024354
+      },
+      "test": {
+        "questions": 90,
+        "in_scope": 70,
+        "out_of_scope": 20,
+        "recall_at_k": 0.9857142857142858,
+        "top1_accuracy": 0.8428571428571429,
+        "correct_answer_rate": 0.7428571428571429,
+        "out_of_scope_false_answer_rate": 0.1,
+        "answer_precision": 0.9285714285714286,
+        "balanced_score": 0.8214285714285714,
+        "median_latency_ms": 8.102050000161398,
+        "p95_latency_ms": 8.484699996188283
+      }
+    }
+  }
+}
